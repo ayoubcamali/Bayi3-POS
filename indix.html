@@ -1,0 +1,729 @@
+<html dir="rtl" lang="ar"><head></head><body class="bg-background text-on-surface antialiased overflow-x-hidden">```html
+
+
+
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Bayi3 POS - نظّم مبيعاتك وفواتيرك بسهولة</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+            tailwind.config = {
+              darkMode: "class",
+              theme: {
+                extend: {
+                  "colors": {
+                          "on-secondary-fixed-variant": "#03497a",
+                          "outline-variant": "#cac4d4",
+                          "on-primary": "#ffffff",
+                          "on-background": "#1b1c1a",
+                          "surface-dim": "#dbdad7",
+                          "on-secondary-container": "#145283",
+                          "secondary-fixed": "#d0e4ff",
+                          "surface-lilac": "#C4B1F9",
+                          "surface-container-highest": "#e4e2df",
+                          "inverse-surface": "#30312f",
+                          "primary-fixed": "#e8ddff",
+                          "secondary": "#2b6193",
+                          "primary-container": "#a78bfa",
+                          "secondary-fixed-dim": "#9ccaff",
+                          "surface-container-high": "#eae8e5",
+                          "tertiary-fixed-dim": "#dcc66e",
+                          "tertiary-fixed": "#f9e287",
+                          "deep-navy": "#261555",
+                          "surface-container": "#efeeeb",
+                          "on-secondary": "#ffffff",
+                          "outline": "#7a7583",
+                          "on-primary-fixed-variant": "#4f319c",
+                          "on-tertiary": "#ffffff",
+                          "on-surface-variant": "#494552",
+                          "on-secondary-fixed": "#001d35",
+                          "on-tertiary-fixed-variant": "#534600",
+                          "error-container": "#ffdad6",
+                          "primary-fixed-dim": "#cebdff",
+                          "on-primary-fixed": "#21005e",
+                          "inverse-primary": "#cebdff",
+                          "secondary-container": "#93c5fd",
+                          "surface-tint": "#674bb5",
+                          "surface-variant": "#e4e2df",
+                          "inverse-on-surface": "#f2f0ed",
+                          "on-error-container": "#93000a",
+                          "error": "#ba1a1a",
+                          "on-tertiary-container": "#3e3400",
+                          "tertiary-container": "#b09c49",
+                          "surface-container-low": "#f5f3f0",
+                          "surface-container-lowest": "#ffffff",
+                          "surface-bright": "#fbf9f6",
+                          "charcoal": "#1B1B1B",
+                          "on-surface": "#1b1c1a",
+                          "on-error": "#ffffff",
+                          "paper-cream": "#F7F3EF",
+                          "on-primary-container": "#3c1989",
+                          "surface": "#fbf9f6",
+                          "primary": "#674bb5",
+                          "on-tertiary-fixed": "#221b00",
+                          "tertiary": "#6e5e0d",
+                          "background": "#F7F5F2"
+                  },
+                  "borderRadius": {
+                          "DEFAULT": "0.25rem",
+                          "lg": "0.5rem",
+                          "xl": "0.75rem",
+                          "2xl": "1rem",
+                          "full": "9999px"
+                  },
+                  "spacing": {
+                          "gutter-desktop": "24px",
+                          "unit": "8px",
+                          "margin-desktop": "40px",
+                          "margin-mobile": "16px",
+                          "container-max-width": "1280px",
+                          "gutter-mobile": "16px"
+                  },
+                  "fontFamily": {
+                          "headline-lg": ["Inter", "sans-serif"],
+                          "caption": ["Inter", "sans-serif"],
+                          "headline-lg-mobile": ["Inter", "sans-serif"],
+                          "headline-xl": ["Inter", "sans-serif"],
+                          "headline-md": ["Inter", "sans-serif"],
+                          "label-sm": ["Inter", "sans-serif"],
+                          "body-md": ["Inter", "sans-serif"],
+                          "body-lg": ["Inter", "sans-serif"]
+                  },
+                  "fontSize": {
+                          "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                          "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                          "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                          "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                          "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                          "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                          "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                          "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                  },
+                  "boxShadow": {
+                      "level-1": "0px 4px 20px rgba(38, 21, 85, 0.04)",
+                      "level-2": "0px 12px 32px rgba(38, 21, 85, 0.08)",
+                  }
+                }
+              }
+            }
+        </script>
+    <style>
+            body { font-family: 'Inter', sans-serif; background-color: #F7F5F2; }
+            .glass-card {
+                background: rgba(255, 255, 255, 0.7);
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+            }
+            .material-symbols-outlined {
+                font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            }
+            .material-symbols-outlined.fill {
+                font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            }
+            .curved-top {
+                clip-path: ellipse(150% 100% at 50% 100%);
+            }
+            .curved-bottom {
+                clip-path: ellipse(150% 100% at 50% 0%);
+            }
+        </style>
+    <!-- TopNavBar -->
+    <nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-charcoal/80 backdrop-blur-md shadow-sm dark:shadow-none transition-all duration-300" id="navbar">
+    <div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max-width mx-auto">
+    <!-- Logo -->
+    <div class="flex items-center gap-2">
+    <span class="text-headline-md font-headline-md font-bold text-deep-navy dark:text-primary-fixed">Bayi3 POS</span>
+    </div>
+    <!-- Desktop Nav -->
+    <div class="hidden md:flex items-center gap-8">
+    <a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary pb-1 text-label-sm font-label-sm hover:opacity-90 transition-opacity" href="#">الرئيسية</a>
+    <a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors text-label-sm font-label-sm" href="#features">المميزات</a>
+    <a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors text-label-sm font-label-sm" href="#pricing">الأسعار</a>
+    <a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors text-label-sm font-label-sm" href="#how-it-works">كيف يعمل</a>
+    <a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors text-label-sm font-label-sm" href="#faq">الأسئلة الشائعة</a>
+    <a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors text-label-sm font-label-sm" href="#contact">تواصل معنا</a>
+    </div>
+    <!-- Actions -->
+    <div class="flex items-center gap-4">
+    <div class="bg-surface-container-high rounded-xl p-1 flex items-center">
+    <button class="px-3 py-1 text-label-sm font-label-sm text-on-surface-variant bg-surface rounded-lg shadow-sm">عربي</button>
+    <button class="px-3 py-1 text-label-sm font-label-sm text-outline hover:text-on-surface transition-colors">FR</button>
+    </div>
+    <button class="hidden md:block h-12 px-6 bg-primary text-on-primary rounded-lg text-label-sm font-label-sm font-bold shadow-level-1 hover:shadow-level-2 hover:-translate-y-0.5 transition-all duration-200">جرّب مجانًا</button>
+    <!-- Mobile Menu Toggle -->
+    <button class="md:hidden text-deep-navy p-2">
+    <span class="material-symbols-outlined">menu</span>
+    </button>
+    </div>
+    </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 md:pt-48 md:pb-32 px-margin-mobile md:px-margin-desktop relative overflow-hidden">
+    <!-- Abstract Background Elements -->
+    <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-primary-container/20 rounded-full blur-[100px] -z-10 translate-x-1/2 -translate-y-1/4"></div>
+    <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-surface-lilac/30 rounded-full blur-[80px] -z-10 -translate-x-1/3 translate-y-1/3"></div>
+    <div class="max-w-container-max-width mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    <div class="flex flex-col items-start space-y-6 z-10">
+    <div class="inline-flex items-center gap-2 px-4 py-2 bg-white rounded-full shadow-level-1 text-primary text-label-sm font-label-sm">
+    <span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-pulse"></span>
+                        التطبيق رقم 1 للتجار في المغرب
+                    </div>
+    <h1 class="text-headline-xl font-headline-xl text-deep-navy leading-tight">
+                        نظّم مبيعاتك وفواتيرك <br/>
+    <span class="text-primary relative inline-block">
+                            بسهولة من هاتفك
+                            <svg class="absolute w-full h-3 -bottom-1 left-0 text-surface-lilac/50" preserveaspectratio="none" viewbox="0 0 100 10"><path d="M0 5 Q 50 10 100 5" fill="none" stroke="currentColor" stroke-width="4"></path></svg>
+    </span>
+    </h1>
+    <p class="text-body-lg font-body-lg text-on-surface-variant max-w-md leading-relaxed">
+                        حوّل هاتفك الذكي إلى نقطة بيع متكاملة. تتبع مخزونك، راقب أرباحك اليومية، وقم بإدارة ديون عملائك بكل بساطة وأمان.
+                    </p>
+    <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto mt-4">
+    <button class="h-12 px-8 bg-primary text-on-primary rounded-lg text-label-sm font-label-sm font-bold shadow-level-1 hover:shadow-level-2 hover:-translate-y-0.5 transition-all duration-200 w-full sm:w-auto">
+                            ابدأ مجانًا الآن
+                        </button>
+    <button class="h-12 px-8 bg-surface-container-high text-deep-navy rounded-lg text-label-sm font-label-sm font-bold hover:bg-surface-variant transition-colors duration-200 w-full sm:w-auto flex items-center justify-center gap-2">
+    <span class="material-symbols-outlined">play_circle</span>
+                            شاهد كيف يعمل
+                        </button>
+    </div>
+    <div class="pt-8 flex items-center gap-4 border-t border-surface-variant w-full">
+    <div class="flex -space-x-2 space-x-reverse">
+    <img alt="مستخدم 1" class="w-10 h-10 rounded-full border-2 border-background object-cover" data-alt="A close-up portrait of a professional Moroccan small business owner, smiling gently. The image is bright, modern, and has a clean light-mode aesthetic with soft, natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWul16zCD4_td5BqOzBSIwb_GnavG1K_Tnh-TXpH6a7028fAEZaDrVPh6rvX-7cNL-dUHRKDwo6GSNlV1Vnv6RsHAlJS1kTSF_i675OrxxOjQqUyxkZTdiJ39Zum1FYWfOq4E7doryIzfH_eO4QvLhEsmeyKRyWQitnJNtZZV7_MsrtROd5A_Uhks_7NETZebA1C7aL1fvKz6LW9ALdyKlIW7gta6mkDdpdX6RWGVMg77asd81d-ewtcvNsDUGzxqpR5gZ-QQxWBg"/>
+    <img alt="مستخدم 2" class="w-10 h-10 rounded-full border-2 border-background object-cover" data-alt="A portrait of a confident male entrepreneur in a modern retail setting. The lighting is soft and bright, fitting a premium SaaS marketing site in a light-mode palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4t27aL2FYkaRfYnI02Z5tnM9fLc81V-HK9rJcnlpxaAQvie7zSBAAqzD41pVpz3pN3gXctvTovjuC8a5PATwfT0KVvy9DfyYJIMRP9YgBW9aIEeNW14ezjEziiwzFmHdpbN0WXqdSQo7U0GQS0nFPr3NXAGB7_4MhKr6jIfiT5bLWouT9e15FbV6ROWNYg7XtYwIzTWB3pX_9AWjaop33MydEJ0QmBCxz6swh2vV5IX4ETxSOFwGxhHTWhll9SU_vrIZIrJvA5ZY"/>
+    <img alt="مستخدم 3" class="w-10 h-10 rounded-full border-2 border-background object-cover" data-alt="A portrait of a young female shop owner looking confident and approachable. The background is slightly blurred with natural daylight, aligning with a clean, trustworthy brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2CZHvZ-wsMR0Dxxkdf7EPd5IVdOoy_1-U782DzWv9_UTf_wLE3_5EA_VhSoOqn1WAZ1_tTWuGUR2DgyRD4HsNy_Ji4oD9dv-RLdUpXS9lBM2kywFIqxT1KBBnkOeodMDMK649WiDp--0mo4qZnNEs3SRwHKj76TmW_vtSABP9X8JKdaASaj2CD1NKAdWVaXTfMUTX7d4BMi1CxfHJ9ABwxw0t1zY0YxBqHg82swbQNzgcoTjsuzEfsbCWQrTkOjgj4ExvREViI4o"/>
+    <div class="w-10 h-10 rounded-full border-2 border-background bg-surface-lilac text-primary flex items-center justify-center text-caption font-caption font-bold">+5k</div>
+    </div>
+    <div class="text-label-sm font-label-sm text-on-surface-variant">
+                            انضم إلى آلاف التجار المغاربة
+                        </div>
+    </div>
+    </div>
+    <!-- Hero Image / Mockup -->
+    <div class="relative flex justify-center lg:justify-end z-10 perspective-1000">
+    <div class="relative w-[280px] md:w-[320px] rounded-[2.5rem] border-[8px] border-charcoal bg-white shadow-level-2 transform rotate-y-[-10deg] rotate-x-[5deg] transition-transform duration-500 hover:rotate-y-0 hover:rotate-x-0">
+    <!-- Notch -->
+    <div class="absolute top-0 inset-x-0 h-6 bg-charcoal rounded-b-xl w-32 mx-auto z-20"></div>
+    <!-- App Screen Mockup -->
+    <div class="h-[600px] md:h-[650px] w-full bg-background rounded-[2rem] overflow-hidden flex flex-col relative">
+    <!-- Mock App Header -->
+    <div class="bg-primary p-6 pt-12 text-white">
+    <div class="flex justify-between items-center mb-6">
+    <div>
+    <p class="text-caption font-caption text-primary-fixed-dim">مرحباً، محمد</p>
+    <p class="font-bold text-label-sm">متجر الأمل</p>
+    </div>
+    <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center backdrop-blur-sm">
+    <span class="material-symbols-outlined">notifications</span>
+    </div>
+    </div>
+    <div class="bg-white/10 p-4 rounded-xl backdrop-blur-sm border border-white/20">
+    <p class="text-caption font-caption text-primary-fixed-dim mb-1">مبيعات اليوم</p>
+    <p class="text-headline-md font-headline-md font-bold">1,250.00 د.م</p>
+    </div>
+    </div>
+    <!-- Mock App Content -->
+    <div class="flex-1 p-4 bg-background">
+    <div class="grid grid-cols-2 gap-4 mb-6">
+    <div class="bg-white p-4 rounded-2xl shadow-level-1 flex flex-col items-center justify-center gap-2">
+    <div class="w-12 h-12 bg-primary/10 text-primary rounded-full flex items-center justify-center">
+    <span class="material-symbols-outlined">point_of_sale</span>
+    </div>
+    <span class="text-label-sm font-label-sm font-semibold">بيع جديد</span>
+    </div>
+    <div class="bg-white p-4 rounded-2xl shadow-level-1 flex flex-col items-center justify-center gap-2">
+    <div class="w-12 h-12 bg-secondary/10 text-secondary rounded-full flex items-center justify-center">
+    <span class="material-symbols-outlined">inventory_2</span>
+    </div>
+    <span class="text-label-sm font-label-sm font-semibold">المنتجات</span>
+    </div>
+    </div>
+    <h3 class="text-label-sm font-label-sm font-bold text-deep-navy mb-3">آخر المعاملات</h3>
+    <div class="space-y-3">
+    <div class="bg-white p-3 rounded-xl shadow-sm border border-surface-variant flex justify-between items-center">
+    <div class="flex items-center gap-3">
+    <div class="w-10 h-10 bg-surface-container rounded-lg flex items-center justify-center text-outline">
+    <span class="material-symbols-outlined text-sm">receipt</span>
+    </div>
+    <div>
+    <p class="text-label-sm font-label-sm font-semibold text-deep-navy">فاتورة #1042</p>
+    <p class="text-caption font-caption text-outline">10:45 صباحاً</p>
+    </div>
+    </div>
+    <span class="text-label-sm font-label-sm font-bold text-primary">120.00 د.م</span>
+    </div>
+    <div class="bg-white p-3 rounded-xl shadow-sm border border-surface-variant flex justify-between items-center">
+    <div class="flex items-center gap-3">
+    <div class="w-10 h-10 bg-surface-container rounded-lg flex items-center justify-center text-outline">
+    <span class="material-symbols-outlined text-sm">receipt</span>
+    </div>
+    <div>
+    <p class="text-label-sm font-label-sm font-semibold text-deep-navy">فاتورة #1041</p>
+    <p class="text-caption font-caption text-outline">09:30 صباحاً</p>
+    </div>
+    </div>
+    <span class="text-label-sm font-label-sm font-bold text-primary">45.50 د.م</span>
+    </div>
+    </div>
+    </div>
+    <!-- Mock App Bottom Nav -->
+    <div class="bg-white border-t border-surface-variant px-6 py-3 flex justify-between items-center pb-8">
+    <div class="flex flex-col items-center text-primary">
+    <span class="material-symbols-outlined fill">home</span>
+    </div>
+    <div class="flex flex-col items-center text-outline-variant">
+    <span class="material-symbols-outlined">analytics</span>
+    </div>
+    <div class="flex flex-col items-center text-outline-variant">
+    <span class="material-symbols-outlined">group</span>
+    </div>
+    <div class="flex flex-col items-center text-outline-variant">
+    <span class="material-symbols-outlined">settings</span>
+    </div>
+    </div>
+    </div>
+    </div>
+    <!-- Floating Elements -->
+    <div class="absolute top-20 -right-12 bg-white px-4 py-3 rounded-2xl shadow-level-2 border border-surface-variant animate-bounce-slow flex items-center gap-3 z-30">
+    <div class="w-10 h-10 bg-tertiary-fixed rounded-full flex items-center justify-center text-on-tertiary-fixed-variant">
+    <span class="material-symbols-outlined">receipt_long</span>
+    </div>
+    <div>
+    <p class="text-caption font-caption text-outline">تم الدفع</p>
+    <p class="text-label-sm font-label-sm font-bold text-deep-navy">+450 د.م</p>
+    </div>
+    </div>
+    <div class="absolute bottom-32 -left-8 bg-white p-3 rounded-2xl shadow-level-2 border border-surface-variant animate-bounce-slow-delayed flex items-center gap-3 z-30">
+    <div class="w-10 h-10 bg-surface-lilac rounded-full flex items-center justify-center text-primary">
+    <span class="material-symbols-outlined">inventory_2</span>
+    </div>
+    <div>
+    <p class="text-caption font-caption text-outline">تنبيه المخزون</p>
+    <p class="text-label-sm font-label-sm font-bold text-deep-navy">منتج قارب على الانتهاء</p>
+    </div>
+    </div>
+    </div>
+    </div>
+    </section>
+    <!-- Solution Section -->
+    <section class="py-24 bg-white relative curved-top mt-[-40px] z-20">
+    <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop relative">
+    <div class="text-center mb-16">
+    <h2 class="text-headline-lg font-headline-lg text-deep-navy mb-4">كل ما يحتاجه محلك في تطبيق واحد</h2>
+    <p class="text-body-md font-body-md text-on-surface-variant max-w-2xl mx-auto">أدوات متكاملة مصممة خصيصاً لتسهيل عملك اليومي وزيادة أرباحك.</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <!-- Solution Cards -->
+    <div class="bg-background p-6 rounded-2xl border border-surface-variant flex gap-4 hover:shadow-level-1 transition-all">
+    <div class="w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center shrink-0">
+    <span class="material-symbols-outlined">point_of_sale</span>
+    </div>
+    <div>
+    <h3 class="text-label-sm font-label-sm font-bold text-deep-navy mb-1">بيع سريع</h3>
+    <p class="text-caption font-caption text-on-surface-variant">واجهة سهلة لإتمام عمليات البيع في ثوانٍ معدودة.</p>
+    </div>
+    </div>
+    <div class="bg-background p-6 rounded-2xl border border-surface-variant flex gap-4 hover:shadow-level-1 transition-all">
+    <div class="w-12 h-12 bg-secondary/10 text-secondary rounded-xl flex items-center justify-center shrink-0">
+    <span class="material-symbols-outlined">receipt</span>
+    </div>
+    <div>
+    <h3 class="text-label-sm font-label-sm font-bold text-deep-navy mb-1">فاتورة فورية</h3>
+    <p class="text-caption font-caption text-on-surface-variant">إصدار وطباعة فواتير احترافية أو إرسالها عبر واتساب.</p>
+    </div>
+    </div>
+    <div class="bg-background p-6 rounded-2xl border border-surface-variant flex gap-4 hover:shadow-level-1 transition-all">
+    <div class="w-12 h-12 bg-tertiary/10 text-tertiary rounded-xl flex items-center justify-center shrink-0">
+    <span class="material-symbols-outlined">inventory</span>
+    </div>
+    <div>
+    <h3 class="text-label-sm font-label-sm font-bold text-deep-navy mb-1">مخزون منظم</h3>
+    <p class="text-caption font-caption text-on-surface-variant">تتبع كميات المنتجات وتنبيهات عند اقتراب نفاذها.</p>
+    </div>
+    </div>
+    <div class="bg-background p-6 rounded-2xl border border-surface-variant flex gap-4 hover:shadow-level-1 transition-all">
+    <div class="w-12 h-12 bg-error/10 text-error rounded-xl flex items-center justify-center shrink-0">
+    <span class="material-symbols-outlined">account_balance_wallet</span>
+    </div>
+    <div>
+    <h3 class="text-label-sm font-label-sm font-bold text-deep-navy mb-1">ديون واضحة</h3>
+    <p class="text-caption font-caption text-on-surface-variant">سجل كامل لديون العملاء مع ميزة إرسال تذكيرات الدفع.</p>
+    </div>
+    </div>
+    <div class="bg-background p-6 rounded-2xl border border-surface-variant flex gap-4 hover:shadow-level-1 transition-all">
+    <div class="w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center shrink-0">
+    <span class="material-symbols-outlined">insights</span>
+    </div>
+    <div>
+    <h3 class="text-label-sm font-label-sm font-bold text-deep-navy mb-1">تقارير يومية</h3>
+    <p class="text-caption font-caption text-on-surface-variant">ملخصات شاملة للمبيعات والأرباح بنهاية كل يوم.</p>
+    </div>
+    </div>
+    <div class="bg-background p-6 rounded-2xl border border-surface-variant flex gap-4 hover:shadow-level-1 transition-all">
+    <div class="w-12 h-12 bg-surface-lilac/30 text-primary rounded-xl flex items-center justify-center shrink-0">
+    <span class="material-symbols-outlined">cloud_sync</span>
+    </div>
+    <div>
+    <h3 class="text-label-sm font-label-sm font-bold text-deep-navy mb-1">مزامنة آمنة</h3>
+    <p class="text-caption font-caption text-on-surface-variant">حفظ تلقائي لبياناتك في السحابة لحمايتها من الضياع.</p>
+    </div>
+    </div>
+    </div>
+    </div>
+    </section>
+    <!-- Moroccan Market Section -->
+    <section class="py-24 bg-background relative">
+    <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="text-center mb-16">
+    <h2 class="text-headline-lg font-headline-lg text-deep-navy mb-4">مصمم خصيصًا للتجار في المغرب</h2>
+    <p class="text-body-md font-body-md text-on-surface-variant max-w-2xl mx-auto">نفهم احتياجات السوق المغربي وطريقة عملك اليومية.</p>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="bg-white p-4 rounded-2xl text-center border border-surface-variant flex flex-col items-center justify-center">
+    <span class="text-headline-md text-primary font-bold mb-2">د.م</span>
+    <span class="text-label-sm font-bold text-deep-navy">العملة المحلية</span>
+    </div>
+    <div class="bg-white p-4 rounded-2xl text-center border border-surface-variant flex flex-col items-center justify-center">
+    <div class="flex gap-2 mb-2">
+    <span class="px-2 py-1 bg-surface-container rounded text-xs font-bold">عربي</span>
+    <span class="px-2 py-1 bg-surface-container rounded text-xs font-bold">FR</span>
+    </div>
+    <span class="text-label-sm font-bold text-deep-navy">ثنائي اللغة</span>
+    </div>
+    <div class="bg-white p-4 rounded-2xl text-center border border-surface-variant flex flex-col items-center justify-center">
+    <span class="material-symbols-outlined text-3xl text-secondary mb-2">store</span>
+    <span class="text-label-sm font-bold text-deep-navy">للمحلات الصغيرة</span>
+    </div>
+    <div class="bg-white p-4 rounded-2xl text-center border border-surface-variant flex flex-col items-center justify-center">
+    <span class="material-symbols-outlined text-3xl text-tertiary mb-2">book</span>
+    <span class="text-label-sm font-bold text-deep-navy">ميزة الكريدي</span>
+    </div>
+    </div>
+    </div>
+    </section>
+    <!-- Mini App Demo Section -->
+    <section class="py-24 bg-surface-container-low relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-full h-full bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/5 via-transparent to-transparent"></div>
+    <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+    <div class="text-center mb-16">
+    <h2 class="text-headline-lg font-headline-lg text-deep-navy mb-4">جرّب تجربة البيع في 3 خطوات</h2>
+    <p class="text-body-md font-body-md text-on-surface-variant max-w-2xl mx-auto">بساطة لا مثيل لها في إدارة مبيعاتك.</p>
+    </div>
+    <div class="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16">
+    <!-- Step 1 -->
+    <div class="flex flex-col items-center text-center max-w-xs relative">
+    <div class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center font-bold text-lg mb-4 shadow-md z-10">1</div>
+    <div class="bg-white p-4 rounded-2xl shadow-level-1 border border-surface-variant w-full mb-4">
+    <div class="flex items-center gap-3 border-b border-surface-variant pb-2 mb-2">
+    <div class="w-10 h-10 bg-surface-container rounded-lg"></div>
+    <div class="h-4 bg-surface-container rounded w-20"></div>
+    </div>
+    <div class="h-8 bg-primary/10 rounded w-full flex items-center justify-center text-primary text-xs font-bold">اختر المنتج</div>
+    </div>
+    <h3 class="text-label-sm font-bold text-deep-navy">اختر المنتج</h3>
+    <!-- Arrow (Desktop only) -->
+    <div class="hidden md:block absolute top-1/2 -left-12 transform -translate-y-1/2 rotate-180">
+    <span class="material-symbols-outlined text-surface-variant text-4xl">arrow_right_alt</span>
+    </div>
+    </div>
+    <!-- Step 2 -->
+    <div class="flex flex-col items-center text-center max-w-xs relative">
+    <div class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center font-bold text-lg mb-4 shadow-md z-10">2</div>
+    <div class="bg-white p-4 rounded-2xl shadow-level-1 border border-surface-variant w-full mb-4">
+    <div class="flex justify-between items-center bg-surface-container p-2 rounded-lg">
+    <span class="material-symbols-outlined text-outline">remove</span>
+    <span class="font-bold">2</span>
+    <span class="material-symbols-outlined text-primary">add</span>
+    </div>
+    </div>
+    <h3 class="text-label-sm font-bold text-deep-navy">حدد الكمية</h3>
+    <!-- Arrow (Desktop only) -->
+    <div class="hidden md:block absolute top-1/2 -left-12 transform -translate-y-1/2 rotate-180">
+    <span class="material-symbols-outlined text-surface-variant text-4xl">arrow_right_alt</span>
+    </div>
+    </div>
+    <!-- Step 3 -->
+    <div class="flex flex-col items-center text-center max-w-xs">
+    <div class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center font-bold text-lg mb-4 shadow-md z-10">3</div>
+    <div class="bg-white p-4 rounded-2xl shadow-level-1 border border-surface-variant w-full mb-4">
+    <div class="h-8 bg-primary rounded w-full flex items-center justify-center text-white text-xs font-bold mb-2">حفظ</div>
+    <div class="h-8 bg-surface-container-high rounded w-full flex items-center justify-center text-deep-navy text-xs font-bold gap-1">
+    <span class="material-symbols-outlined text-sm">print</span> طباعة
+                        </div>
+    </div>
+    <h3 class="text-label-sm font-bold text-deep-navy">احفظ الفاتورة واطبعها</h3>
+    </div>
+    </div>
+    </div>
+    </section>
+    <!-- Comparison Section -->
+    <section class="py-24 bg-white">
+    <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="text-center mb-16">
+    <h2 class="text-headline-lg font-headline-lg text-deep-navy mb-4">لماذا تنتقل إلى نظام رقمي؟</h2>
+    </div>
+    <div class="bg-background rounded-3xl p-1 md:p-2 border border-surface-variant max-w-4xl mx-auto overflow-hidden">
+    <div class="grid grid-cols-2">
+    <!-- Old Way -->
+    <div class="bg-white p-6 md:p-10 rounded-[1.3rem] m-1 text-center">
+    <h3 class="text-headline-md font-bold text-outline-variant mb-6">الطريقة التقليدية</h3>
+    <ul class="space-y-4 text-right inline-block">
+    <li class="flex items-center gap-3 text-on-surface-variant">
+    <span class="material-symbols-outlined text-error">close</span> دفتر ورقي غير منظم
+                            </li>
+    <li class="flex items-center gap-3 text-on-surface-variant">
+    <span class="material-symbols-outlined text-error">close</span> حساب يدوي يستغرق وقتاً
+                            </li>
+    <li class="flex items-center gap-3 text-on-surface-variant">
+    <span class="material-symbols-outlined text-error">close</span> نسيان الديون وفقدانها
+                            </li>
+    </ul>
+    </div>
+    <!-- New Way -->
+    <div class="bg-primary/5 p-6 md:p-10 rounded-[1.3rem] m-1 text-center border border-primary/20">
+    <h3 class="text-headline-md font-bold text-primary mb-6">Bayi3 POS</h3>
+    <ul class="space-y-4 text-right inline-block">
+    <li class="flex items-center gap-3 text-deep-navy font-medium">
+    <span class="material-symbols-outlined text-primary">check_circle</span> فواتير رقمية سريعة
+                            </li>
+    <li class="flex items-center gap-3 text-deep-navy font-medium">
+    <span class="material-symbols-outlined text-primary">check_circle</span> حساب تلقائي ودقيق
+                            </li>
+    <li class="flex items-center gap-3 text-deep-navy font-medium">
+    <span class="material-symbols-outlined text-primary">check_circle</span> تتبع دقيق لديون العملاء
+                            </li>
+    </ul>
+    </div>
+    </div>
+    </div>
+    </div>
+    </section>
+    <!-- Call to action Strip -->
+    <section class="bg-primary py-12 relative overflow-hidden">
+    <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMiIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIwLjIiLz48L3N2Zz4=')] opacity-30"></div>
+    <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop relative z-10 flex flex-col md:flex-row items-center justify-between gap-6">
+    <h2 class="text-headline-md font-headline-md font-bold text-white text-center md:text-right">جاهز لتنظيم محلك؟</h2>
+    <div class="flex gap-4">
+    <button class="h-12 px-8 bg-white text-primary rounded-lg text-label-sm font-label-sm font-bold shadow-md hover:bg-surface-bright transition-colors">حمّل التطبيق الآن</button>
+    </div>
+    </div>
+    </section>
+    <section class="py-20 bg-background">
+    <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="text-center mb-16">
+    <span class="text-primary font-bold text-label-sm tracking-wider uppercase mb-2 block">التحديات اليومية</span>
+    <h2 class="text-headline-lg font-headline-lg text-deep-navy mb-4">هل ما زلت تدير مبيعاتك بالدفتر أو الذاكرة؟</h2>
+    <p class="text-body-md font-body-md text-on-surface-variant max-w-2xl mx-auto">
+                    كثير من أصحاب المحلات يضيعون الوقت في كتابة الفواتير يدويًا، تتبع الديون، حساب المخزون، ومعرفة أرباح اليوم. Bayi3 POS يساعدك على تنظيم كل هذا من هاتفك فقط.
+                </p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+    <!-- Problem Card 1 -->
+    <div class="bg-white p-6 rounded-3xl shadow-level-1 border border-surface-variant flex flex-col items-center text-center hover:shadow-level-2 transition-all">
+    <div class="w-12 h-12 bg-error-container/20 text-error rounded-full flex items-center justify-center mb-4">
+    <span class="material-symbols-outlined">trending_down</span>
+    </div>
+    <h3 class="text-label-sm font-label-sm font-bold text-deep-navy">صعوبة تتبع المبيعات اليومية</h3>
+    </div>
+    <!-- Problem Card 2 -->
+    <div class="bg-white p-6 rounded-3xl shadow-level-1 border border-surface-variant flex flex-col items-center text-center hover:shadow-level-2 transition-all">
+    <div class="w-12 h-12 bg-error-container/20 text-error rounded-full flex items-center justify-center mb-4">
+    <span class="material-symbols-outlined">person_off</span>
+    </div>
+    <h3 class="text-label-sm font-label-sm font-bold text-deep-navy">نسيان ديون الزبائن</h3>
+    </div>
+    <!-- Problem Card 3 -->
+    <div class="bg-white p-6 rounded-3xl shadow-level-1 border border-surface-variant flex flex-col items-center text-center hover:shadow-level-2 transition-all">
+    <div class="w-12 h-12 bg-error-container/20 text-error rounded-full flex items-center justify-center mb-4">
+    <span class="material-symbols-outlined">production_quantity_limits</span>
+    </div>
+    <h3 class="text-label-sm font-label-sm font-bold text-deep-navy">نفاد المنتجات بدون انتباه</h3>
+    </div>
+    <!-- Problem Card 4 -->
+    <div class="bg-white p-6 rounded-3xl shadow-level-1 border border-surface-variant flex flex-col items-center text-center hover:shadow-level-2 transition-all">
+    <div class="w-12 h-12 bg-error-container/20 text-error rounded-full flex items-center justify-center mb-4">
+    <span class="material-symbols-outlined">calculate</span>
+    </div>
+    <h3 class="text-label-sm font-label-sm font-bold text-deep-navy">صعوبة حساب الأرباح</h3>
+    </div>
+    <!-- Problem Card 5 -->
+    <div class="bg-white p-6 rounded-3xl shadow-level-1 border border-surface-variant flex flex-col items-center text-center hover:shadow-level-2 transition-all">
+    <div class="w-12 h-12 bg-error-container/20 text-error rounded-full flex items-center justify-center mb-4">
+    <span class="material-symbols-outlined">description</span>
+    </div>
+    <h3 class="text-label-sm font-label-sm font-bold text-deep-navy">الفواتير الورقية غير منظمة</h3>
+    </div>
+    </div>
+    </div>
+    </section>
+    <!-- Target Audience Section -->
+    <section class="py-20 bg-white">
+    <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="text-center mb-16">
+    <h2 class="text-headline-lg font-headline-lg text-deep-navy mb-4">مصمم خصيصاً لتجار التجزئة</h2>
+    <p class="text-body-md font-body-md text-on-surface-variant max-w-2xl mx-auto">سواء كنت تدير متجراً كبيراً أو كشكاً صغيراً، تطبيقنا يتكيف مع احتياجات عملك.</p>
+    </div>
+    <div class="flex flex-wrap justify-center gap-4 md:gap-6">
+    <div class="px-6 py-4 bg-background rounded-2xl border border-surface-variant flex items-center gap-3 hover:shadow-level-1 hover:border-primary-container transition-all cursor-default">
+    <span class="material-symbols-outlined text-primary text-2xl">storefront</span>
+    <span class="text-label-sm font-label-sm font-semibold text-deep-navy">محلات المواد الغذائية</span>
+    </div>
+    <div class="px-6 py-4 bg-background rounded-2xl border border-surface-variant flex items-center gap-3 hover:shadow-level-1 hover:border-primary-container transition-all cursor-default">
+    <span class="material-symbols-outlined text-secondary text-2xl">checkroom</span>
+    <span class="text-label-sm font-label-sm font-semibold text-deep-navy">محلات الملابس</span>
+    </div>
+    <div class="px-6 py-4 bg-background rounded-2xl border border-surface-variant flex items-center gap-3 hover:shadow-level-1 hover:border-primary-container transition-all cursor-default">
+    <span class="material-symbols-outlined text-tertiary text-2xl">headphones</span>
+    <span class="text-label-sm font-label-sm font-semibold text-deep-navy">إكسسوارات الهاتف</span>
+    </div>
+    <div class="px-6 py-4 bg-background rounded-2xl border border-surface-variant flex items-center gap-3 hover:shadow-level-1 hover:border-primary-container transition-all cursor-default">
+    <span class="material-symbols-outlined text-primary text-2xl">jamboard_kiosk</span>
+    <span class="text-label-sm font-label-sm font-semibold text-deep-navy">الأكشاك</span>
+    </div>
+    <div class="px-6 py-4 bg-background rounded-2xl border border-surface-variant flex items-center gap-3 hover:shadow-level-1 hover:border-primary-container transition-all cursor-default">
+    <span class="material-symbols-outlined text-secondary text-2xl">menu_book</span>
+    <span class="text-label-sm font-label-sm font-semibold text-deep-navy">المكتبات</span>
+    </div>
+    <div class="px-6 py-4 bg-background rounded-2xl border border-surface-variant flex items-center gap-3 hover:shadow-level-1 hover:border-primary-container transition-all cursor-default">
+    <span class="material-symbols-outlined text-tertiary text-2xl">person</span>
+    <span class="text-label-sm font-label-sm font-semibold text-deep-navy">البائعون المستقلون</span>
+    </div>
+    </div>
+    </div>
+    </section>
+    <!-- Bento Grid Features -->
+    <section class="py-24 bg-background" id="features">
+    <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="mb-16 md:w-2/3">
+    <span class="text-primary font-bold text-label-sm tracking-wider uppercase mb-2 block">المميزات الأساسية</span>
+    <h2 class="text-headline-xl font-headline-xl text-deep-navy leading-tight mb-6">كل ما تحتاجه لإدارة تجارتك بنجاح في مكان واحد.</h2>
+    </div>
+    <!-- Bento Layout -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[250px]">
+    <!-- Feature 1: Large Box -->
+    <div class="md:col-span-2 md:row-span-2 bg-white rounded-3xl p-8 shadow-level-1 border border-surface-variant relative overflow-hidden group">
+    <div class="absolute top-0 right-0 w-full h-full bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+    <div class="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
+    <span class="material-symbols-outlined text-3xl">inventory_2</span>
+    </div>
+    <h3 class="text-headline-md font-headline-md font-bold text-deep-navy mb-3">إدارة المخزون الذكية</h3>
+    <p class="text-body-md font-body-md text-on-surface-variant max-w-md">أضف منتجاتك بسرعة مع الصور والباركود. تتبع الكميات المتوفرة واحصل على تنبيهات قبل نفاذ المخزون لتجنب خسارة المبيعات.</p>
+    <div class="absolute -bottom-10 -left-10 w-64 h-64 bg-surface-container-high rounded-full opacity-50 z-0"></div>
+    <!-- Small UI snippet -->
+    <div class="absolute bottom-8 left-8 bg-white p-4 rounded-xl shadow-level-2 border border-surface-variant w-64 z-10 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+    <div class="flex justify-between items-center mb-3">
+    <span class="text-caption font-caption font-bold text-deep-navy">زيت زيتون 1 لتر</span>
+    <span class="text-error bg-error-container text-xs px-2 py-1 rounded-md">متبقي 3</span>
+    </div>
+    <div class="w-full bg-surface-variant h-2 rounded-full overflow-hidden">
+    <div class="bg-error w-[15%] h-full"></div>
+    </div>
+    </div>
+    </div>
+    <!-- Feature 2: Standard Box -->
+    <div class="bg-white rounded-3xl p-8 shadow-level-1 border border-surface-variant flex flex-col hover:shadow-level-2 transition-shadow duration-300">
+    <div class="w-12 h-12 bg-secondary/10 rounded-2xl flex items-center justify-center text-secondary mb-4">
+    <span class="material-symbols-outlined text-2xl">point_of_sale</span>
+    </div>
+    <h3 class="text-label-sm font-label-sm font-bold text-deep-navy mb-2 text-lg">إنشاء سريع للفواتير</h3>
+    <p class="text-caption font-caption text-on-surface-variant flex-grow">واجهة بيع سلسة وسريعة لتسجيل المشتريات في ثوانٍ، حتى في أوقات الذروة.</p>
+    </div>
+    <!-- Feature 3: Standard Box -->
+    <div class="bg-deep-navy rounded-3xl p-8 shadow-level-1 relative overflow-hidden group">
+    <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjIiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4wNSkiLz48L3N2Zz4=')] opacity-50"></div>
+    <div class="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center text-tertiary-fixed mb-4 relative z-10">
+    <span class="material-symbols-outlined text-2xl">print</span>
+    </div>
+    <h3 class="text-label-sm font-label-sm font-bold text-white mb-2 text-lg relative z-10">طباعة البلوتوث</h3>
+    <p class="text-caption font-caption text-surface-variant/80 relative z-10">اطبع الإيصالات للعملاء مباشرة عبر طابعات البلوتوث الحرارية الصغيرة.</p>
+    </div>
+    <!-- Feature 4: Horizontal Box -->
+    <div class="md:col-span-2 bg-white rounded-3xl p-8 shadow-level-1 border border-surface-variant flex flex-col md:flex-row gap-6 items-center hover:border-primary/30 transition-colors">
+    <div class="flex-1">
+    <div class="w-12 h-12 bg-surface-lilac/30 rounded-2xl flex items-center justify-center text-primary mb-4">
+    <span class="material-symbols-outlined text-2xl">book_4</span>
+    </div>
+    <h3 class="text-headline-md font-headline-md font-bold text-deep-navy mb-2">دفتر الديون (الكريدي)</h3>
+    <p class="text-body-md font-body-md text-on-surface-variant">تخلص من الدفتر الورقي. سجل ديون العملاء، تتبع المدفوعات الجزئية، وأرسل تذكيرات عبر واتساب لضمان مستحقاتك.</p>
+    </div>
+    <div class="w-full md:w-1/3 h-full bg-background rounded-2xl border border-surface-variant p-4 flex flex-col justify-center">
+    <div class="flex justify-between items-center border-b border-surface-variant pb-2 mb-2">
+    <span class="text-caption font-caption font-bold text-deep-navy">أحمد ج.</span>
+    <span class="text-error font-bold text-sm">-350 د.م</span>
+    </div>
+    <div class="flex justify-between items-center">
+    <span class="text-caption font-caption font-bold text-deep-navy">فاطمة م.</span>
+    <span class="text-error font-bold text-sm">-120 د.م</span>
+    </div>
+    <button class="mt-4 w-full py-2 bg-surface text-primary text-xs font-bold rounded-lg border border-surface-variant flex items-center justify-center gap-1">
+    <span class="material-symbols-outlined text-[16px]">chat</span>
+                                تذكير
+                            </button>
+    </div>
+    </div>
+    <!-- Feature 5: Standard Box -->
+    <div class="bg-white rounded-3xl p-8 shadow-level-1 border border-surface-variant flex flex-col hover:shadow-level-2 transition-shadow duration-300">
+    <div class="w-12 h-12 bg-tertiary-container/10 rounded-2xl flex items-center justify-center text-tertiary mb-4">
+    <span class="material-symbols-outlined text-2xl">wifi_off</span>
+    </div>
+    <h3 class="text-label-sm font-label-sm font-bold text-deep-navy mb-2 text-lg">يعمل بدون إنترنت</h3>
+    <p class="text-caption font-caption text-on-surface-variant flex-grow">لا تدع انقطاع الإنترنت يوقف عملك. استمر في البيع وسيتم المزامنة السحابية لاحقاً.</p>
+    </div>
+    </div>
+    </div>
+    </section>
+    <!-- Pricing Section -->
+    <section class="py-24 bg-white relative" id="pricing">
+    <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="text-center mb-16">
+    <h2 class="text-headline-lg font-headline-lg text-deep-navy mb-4">أسعار شفافة وبسيطة</h2>
+    <p class="text-body-md font-body-md text-on-surface-variant max-w-2xl mx-auto">اختر الباقة التي تناسب حجم نشاطك التجاري. يمكنك الترقية أو الإلغاء في أي وقت.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+    <!-- Free Plan -->
+    <div class="bg-background rounded-3xl p-8 border border-surface-variant flex flex-col relative z-10 hover:shadow-level-1 transition-shadow bg-paper-cream">
+    <h3 class="text-headline-md font-headline-md font-bold text-deep-navy mb-2">البداية</h3>
+    <div class="flex items-baseline gap-1 mb-6">
+    <span class="text-headline-xl font-headline-xl font-bold text-deep-navy">0</span>
+    <span class="text-label-sm text-on-surface-variant">د.م / للأبد</span>
+    </div>
+    <p class="text-caption font-caption text-on-surface-variant mb-8 h-10">مثالي للمتاجر الصغيرة التي تبدأ رحلتها الرقمية.</p>
+    <ul class="space-y-4 mb-8 flex-grow">
+    <li class="flex items-start gap-3">
+    <span class="material-symbols-outlined text-primary text-[20px] mt-0.5">check_circle</span>
+    <span class="text-label-sm text-deep-navy">عدد غير محدود من المبيعات</span>
+    </li>
+    <li class="flex items-start gap-3">
+    <span class="material-symbols-outlined text-primary text-[20px] mt-0.5">check_circle</span>
+    <span class="text-label-sm text-deep-navy">إدارة حتى 100 منتج</span>
+    </li>
+    <li class="flex items-start gap-3">
+    <span class="material-symbols-outlined text-primary text-[20px] mt-0.5">check_circle</span>
+    <span class="text-label-sm text-deep-navy">تقارير يومية أساسية</span>
+    </li>
+    </ul>
+    <button class="w-full h-12 bg-white text-primary border border-primary/20 rounded-xl text-label-sm font-label-sm font-bold hover:bg-surface-variant transition-colors">ابدأ مجانًا</button>
+    </div>
+    <!-- Essential Plan (Highlighted) -->
+    <div class="bg-deep-navy rounded-3xl p-8 border border-deep-navy flex flex-col relative z-20 shadow-level-2 transform md:-translate-y-4">
+    <div class="absolute top-0 right-1/2 translate-x-1/2 -translate-y-1/2 bg-tertiary-fixed text-on-tertiary-fixed-variant px-4 py-1 rounded-full text-xs font-bold whitespace-nowrap border-2 border-white">
+                            الأكثر شعبية
+                        </div>
+    <h3 class="text-headline-md font-headline-md font-bold text-white mb-2">الأساسي</h3>
+    <div class="flex items-baseline gap-1 mb-6">
+    <span class="text-headline-xl font-headline-xl font-bold text-white">49</span>
+    <span class="text-label-sm text-surface-variant/80">د.م / شهر</span>
+    </div>
+    <p class="text-caption font-caption text-surface-variant/80 mb-8 h-10">للمتاجر النامية التي تحتاج إلى ميزات متقدمة لزيادة الكفاءة.</p>
+    <ul class="space-y-4 mb-8 flex-grow">
+    <li class="flex items-start gap-3">
+    <span class="material-symbols-outlined text-tertiary-fixed text-[20px] mt-0.5">check_circle</span>
+    <span class="text-label-sm text-white">منتجات غير محدودة</span>
+    </li>
+    <li class="flex items-start gap-3">
+    </li></ul></div></div></div></section></body></html>
